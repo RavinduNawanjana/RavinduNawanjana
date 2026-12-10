@@ -49,6 +49,7 @@ R-first reproducible analysis of the associated Figshare survey and SPSS files. 
 
 | Project | Research focus | Main tools |
 |---|---|---|
+| [IRC-DICE integrated assessment model](https://github.com/RavinduNawanjana/irc-dice) | Two-region DICE-2023 model with an endogenous, institution-driven cost of capital for clean energy in emerging and developing economies | Python · Pyomo · IPOPT |
 | [Sri Lanka rice IALM feasibility](https://github.com/RavinduNawanjana/sri-lanka-rice-ialm-feasibility) | AWD, tillage, nutrient management, methane-mitigation evidence and carbon-methodology boundaries | R · Python |
 | [Carbon project methodology due diligence](https://github.com/RavinduNawanjana/carbon-project-methodology-due-diligence) | Carbon-methodology evidence, sensitivity, uncertainty and scenario risk | Python · Jupyter · Quarto |
 | [Sri Lanka waste-to-energy carbon-project design](https://github.com/RavinduNawanjana/sri-lanka-waste-to-energy-carbon-project-design) | Municipal feedstock mass balance, project screening and avoided-emissions sensitivity | Python · Jupyter · Quarto |
