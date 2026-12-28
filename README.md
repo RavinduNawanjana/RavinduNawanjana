@@ -50,6 +50,10 @@ The paper is published in the **ICSBE 2025** conference proceedings. A preprint 
 
 ## Selected computational research
 
+[![Clean-energy cost of capital and emissions control rate in emerging and developing economies, by scenario](https://raw.githubusercontent.com/RavinduNawanjana/irc-dice/main/figures/fig1_wacc_abatement.png)](https://github.com/RavinduNawanjana/irc-dice)
+
+<sub>From [IRC-DICE](https://github.com/RavinduNawanjana/irc-dice), with an illustrative calibration. EMDE is emerging and developing economies and AE is advanced economies plus China. UNI gives EMDE the same cost of capital as AE, REG holds the gap at its 2020 level, FL adds first-loss finance, and JOINT combines first-loss finance with institution-building. The other scenarios are described in the repository.</sub>
+
 | Project | Research focus | Main tools |
 |---|---|---|
 | [IRC-DICE integrated assessment model](https://github.com/RavinduNawanjana/irc-dice) | Two-region DICE-2023 model with an endogenous, institution-driven cost of capital for clean energy in emerging and developing economies | Python · Pyomo · IPOPT |
