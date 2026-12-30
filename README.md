@@ -81,7 +81,11 @@ The paper is published in the **ICSBE 2025** conference proceedings. A preprint 
   <img src="https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-**Applied methods:** linear regression and diagnostics, panel-data methods, fixed effects, difference-in-differences, instrumental variables, regression discontinuity, correlation analysis, reliability analysis, exploratory factor analysis, bootstrapping, survey design, DCF modelling, sensitivity analysis and evidence reconciliation.
+**Applied in these repositories:** integrated assessment modelling, constrained optimisation, linear regression and diagnostics, correlation analysis, reliability analysis, exploratory factor analysis, bootstrapping, Monte Carlo simulation, survey design, DCF modelling and sensitivity analysis.
+
+**Also studied:** panel data, fixed effects, instrumental variables and regression discontinuity.
+
+**Applied in project work:** difference-in-differences, in an additionality assessment for a carbon credit programme in Sri Lanka (not public).
 
 **Qualitative methods:** semi-structured expert interviews, thematic content analysis, policy analysis and institutional mapping.
 
